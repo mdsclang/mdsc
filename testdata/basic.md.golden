@@ -1,0 +1,28 @@
+# paramc
+
+[![PyPI](https://img.shields.io/pypi/v/paramc)](https://pypi.org/project/paramc/) [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Release](https://img.shields.io/github/v/release/mealadev/paramc)](https://github.com/mealadev/paramc/releases)
+
+## Table of Contents
+
+- [Overview](#overview)
+- [Installation](#installation)
+- [Flags](#flags)
+
+## Overview
+
+Declarative airframe and parameter configuration compiler for UAVs.
+Validates bounds and firmware compatibility in CI.
+
+## Installation
+
+```bash
+pip install paramc
+```
+
+## Flags
+
+| Flag    | Description        | Default      |
+| ------- | ------------------ | ------------ |
+| --in    | Input profile path | profile.yaml |
+| --out   | Output param file  | out.param    |
+| --check | Validate only (CI) | false        |

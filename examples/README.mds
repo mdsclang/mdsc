@@ -1,0 +1,22 @@
+doc "mdsc" {
+  badges [license("MIT"), github_release("mdsclang/mdsc")]
+  toc = auto
+
+  section "Overview" {
+    | Zero-dependency Go 1.24 compiler that turns structured `.mds` source files
+    | into clean, deterministic Markdown (`.md`).
+  }
+
+  section "Quick Start" {
+    code bash {
+      go build -o bin/mdsc ./cmd/mdsc
+      ./bin/mdsc build examples/README.mds -o README.md
+    }
+  }
+
+  details "Why use mdsc?" {
+    | Raw Markdown is fragile for aligned tables, badges, TOCs, and shared
+    | snippets across hundreds of repositories. `mdsc` keeps your source clean
+    | and compiles to portable `.md`.
+  }
+}

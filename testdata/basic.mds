@@ -1,0 +1,23 @@
+doc "paramc" {
+  badges [pypi("paramc"), license("MIT"), github_release("mealadev/paramc")]
+  toc = auto
+
+  section "Overview" {
+    | Declarative airframe and parameter configuration compiler for UAVs.
+    | Validates bounds and firmware compatibility in CI.
+  }
+
+  section "Installation" {
+    code bash {
+      pip install paramc
+    }
+  }
+
+  section "Flags" {
+    table ["Flag", "Description", "Default"] {
+      row "--in", "Input profile path", "profile.yaml"
+      row "--out", "Output param file", "out.param"
+      row "--check", "Validate only (CI)", "false"
+    }
+  }
+}
