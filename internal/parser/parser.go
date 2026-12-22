@@ -47,7 +47,7 @@ func (p *parser) parseDocument() (*Document, error) {
 
 	line := strings.TrimSpace(p.peek())
 	if !strings.HasPrefix(line, "doc ") || !strings.HasSuffix(line, "{") {
-		return nil, fmt.Errorf("line %d: expected `doc "Title" {`, got %q", p.pos+1, line)
+		return nil, fmt.Errorf("line %d: expected `doc \"Title\" {`, got %q", p.pos+1, line)
 	}
 	title := strings.TrimSpace(strings.TrimSuffix(strings.TrimPrefix(line, "doc "), "{"))
 	title = unquote(title)
