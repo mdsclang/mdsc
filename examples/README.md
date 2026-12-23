@@ -6,6 +6,7 @@
 
 - [Overview](#overview)
 - [Quick Start](#quick-start)
+  - [Editor Support](#editor-support)
 
 ## Overview
 
@@ -18,6 +19,11 @@ into clean, deterministic Markdown (`.md`).
 go build -o bin/mdsc ./cmd/mdsc
 ./bin/mdsc build examples/README.mds -o README.md
 ```
+
+### Editor Support
+
+Install `BrandonHimpfen.vscode-mdsc` from the VS Code Marketplace for
+syntax highlighting, block folding, and `.mds` snippets.
 
 <details>
 <summary>Why use mdsc?</summary>

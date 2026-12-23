@@ -12,6 +12,11 @@ doc "mdsc" {
       go build -o bin/mdsc ./cmd/mdsc
       ./bin/mdsc build examples/README.mds -o README.md
     }
+
+  section "Editor Support" {
+      | Install `BrandonHimpfen.vscode-mdsc` from the VS Code Marketplace for
+      | syntax highlighting, block folding, and `.mds` snippets.
+    }
   }
 
   details "Why use mdsc?" {
